@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  --width: 10.5%;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  width: 100vw;
+  font-family: "Poppins", sans-serif;
+}
+.nowrap {
+  white-space: nowrap;
+}
+.collection {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  gap: 2%;
+}
+
+.collection__verticalbar {
+  width: 2px;
+  background-color: black;
+}
+.collection .collection__left {
+  padding: 3% 0 0 2%;
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  gap:3%;
+}
+
+.collection__left__categories h1 {
+  font-size: 2.45vw;
+  line-height:5.5vw;
+}
+.collection__left__categories div {
+  display: flex;
+  gap: 4%;
+  font-size: 2.1vw;
+}
+.collection .collection__right {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+}
+ .collection__right .collection__right__input {
+  min-width: 93%;
+  max-width: fit-content;
+  padding: 1.2%;
+  border: 1px solid black;
+  background-color: white;
+  display: flex;
+  gap:1vw;
+  align-items: center;
+  margin: 1.5% 2% 1.5% 0%;
+  border-radius: 10px;
+}
+.collection__right__input input {
+  flex-grow: 1;
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+.collection__right__input .search {
+  display: block;
+}
+.collection__right__input .clear{
+  display: none;
+  font-size:0.7em;
+}
+.collection__right .no-results{
+  width:80%;
+  margin:15% auto 0 auto;
+  display:none;
+}
+.no-results .triangle{
+  font-size:7.5vw;
+}
+.no-results p{
+  font-size:3vw;
+  white-space:nowrap;
+}
+
+.collection__right .collection__right__items {
+  width: 100%;
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap:6vw;
+  row-gap:1vw;
+ 
+}
+.collection__right__items .cards {
+  flex-basis:22%;
+  height:auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2%;
+}
+.cards img{
+    width:100%;
+    height:80%
+}
+.cards h2 {
+  font-size: 2vw;
+  line-height: 1.8vw;
+}
+.cards p{
+     font-size: 1.1vw; 
+}
+@media screen and (max-width:600px){
+    .collection__right .collection__right__input{
+        border-radius:5px ; 
+    }
+}

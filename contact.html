@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!--Google fonts style sheet-->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+     <!--Font awesome link-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--My style sheet-->
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./contact.css" />
+  </head>
+  <body>
+    <!--Navbar section-->
+    <section class="navbar">
+      <div class="navbar__sec1">
+        <h1>Nostra</h1>
+      </div>
+      <div class="navbar__sec2">
+        <a class="nowrap" href="./index.html">Home</a>
+        <a class="nowrap" href="./index.html#new_arrival">New Arrival</a>
+        <a class="nowrap" href="./index.html#most_wanted">Most Wanted</a>
+        <a class="nowrap" href="./collections.html">Collections</a>
+        <a class="nowrap" href="./contact.html">Contact Us</a>
+      </div>
+      <div class="navbar__sec3">
+        <i class="fa-solid fa-bars menu" style="color: #000000"></i>
+      </div>
+    </section>
+    <!--sidebar section -->
+    <section class="sidebar">
+      <div class="sidebar__cross" style="text-align: right">
+        <i class="fa-solid fa-xmark" style="color: #e2e1e1"></i>
+      </div>
+      <div class="sidebar__content">
+        <a href="./index.html">Home</a>
+        <a href="./index.html#new_arrival">New Arrival</a>
+        <a href="./index.html#most_wanted">Most Wanted</a>
+        <a href="./collections.html">Collections</a>
+        <a href="./contact.html">Contact Us</a>
+      </div>
+    </section>
+    <!--contact section-->
+    <section class="contact-form">
+      <h1>Contact Us</h1>
+      <form action="#" class="form">
+        <div>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="Name" required />
+        </div>
+        <div>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="Email" required />
+        </div>
+        <div>
+          <label for="message">Message:</label>
+          <textarea name="Message" id="message"></textarea>
+        </div>
+        <button>Submit</button>
+      </form>
+    </section>
+    <!--News section-->
+    <section class="news">
+      <h2>Join our News Letter</h2>
+      <p>
+        Signup for our email newspaper to get exclusive discounts, updates, and
+        more
+      </p>
+      <input type="email" style="width: 80%" />
+      <button class="nowrap">
+        Subscribe
+        <i class="fa-solid fa-arrow-right" style="color: white"> </i>
+      </button>
+    </section>
+    <section class="footer">
+      <h2>Nostra</h2>
+      <p>
+        The Standard chunk of Lorem ipsum used since the 1500s is reprodused
+        below for those interest
+      </p>
+      <div class="icons">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+      </div>
+      <p>@ 2023 Nostra.com</p>
+    </section>
+
+    <!--Javascript file-->
+    <script src="./contact.js"></script>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.contact-form {
+  background-color: #1d232c;
+  color: #DDDDDD;
+  width: 75%;
+  padding: 5%;
+  margin: 20px auto 20px auto;
+  border-radius: 0.5em;
+}
+.contact-form .form {
+  margin-top: 2.5%;
+  width: 99%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+}
+.form div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+}
+.form div input {
+  padding: 3.1%;
+  border: none;
+  outline: none;
+  border-radius: 0.2em;
+}
+.form div textarea {
+  padding: 4.7%;
+  border: none;
+  outline: none;
+  resize: vertical;
+  border-radius: 0.2em;
+}
+.form button {
+  margin-top: 2%;
+  width: fit-content;
+  padding: 1.5% 2.5% 1.5% 2.5%;
+  background-color: #0056b3;
+  border: none;
+  border-radius:0.2em;
+  color: white;
+}

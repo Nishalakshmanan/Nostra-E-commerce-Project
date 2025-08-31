@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--Google fonts style sheet-->
+   <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--Font awesome link-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--My style sheet-->
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./collections.css">
+</head>
+<body>
+    <header>
+      <!--Popup secton-->
+      <section class="popup">
+        <p>
+          Sign Up and <span style="font-weight: bolder">GET 20% OFF</span> for
+          your first Order
+        </p>
+        <p class="popup__close">
+          <i class="fa-solid fa-xmark" style="color: #e2e1e1"></i>
+        </p>
+      </section>
+    </header>
+    <!--Navbar section-->
+    <section class="navbar">
+      <div class="navbar__sec1">
+        <h1>Nostra</h1>
+      </div>
+      <div class="navbar__sec2">
+        <a class="nowrap" href="./index.html">Home</a>
+        <a class="nowrap" href="./index.html#new_arrival">New Arrival</a>
+        <a class="nowrap" href="./index.html#most_wanted">Most Wanted</a>
+        <a class="nowrap" href="./collections.html">Collections</a>
+        <a class="nowrap" href="./contact.html">Contact Us</a>
+      </div>
+      <div class="navbar__sec3">
+        <i class="fa-solid fa-bars menu" style="color: #000000"></i>
+      </div>
+    </section>
+    <!--sidebar section -->
+    <section class="sidebar">
+      <div class="sidebar__cross" style="text-align:right;"><i class="fa-solid fa-xmark" style="color: #e2e1e1"></i></div>
+      <div class="sidebar__content">
+        <a href="./index.html">Home</a>
+        <a href="./index.html#new_arrival">New Arrival</a>
+        <a href="./index.html#most_wanted">Most Wanted</a>
+        <a href="./collections.html">Collections</a>
+        <a href="./contact.html">Contact Us</a>
+      </div>
+    </section>
+    <main>
+    <!--collection section-->
+    <section class="collection">
+        <div class="collection__left">
+           <div class="collection__left__categories" >
+              <h1>Occasion</h1>
+              <div><input type="checkbox"  id="summer" value="summer"><label for="summer">Summer</label></div>
+              <div><input type="checkbox" id="party" value="party"><label for="party">Party</label></div>
+              <div> <input type="checkbox" id="beach" value="beach" ><label for="beach">Beach</label></div>  
+              
+           </div>
+           <div class="collection__left__categories">
+              <h1>Colors</h1>
+              <div> <input type="checkbox" id="red" value="red"><label for="red">Red</label></div>
+              <div> <input type="checkbox" id="blue" value="blue"><label for="blue">Blue</label></div>
+              <div> <input type="checkbox" id="white" value="white"><label for="white">White</label></div>
+              <div> <input type="checkbox" id="green" value="green"><label for="green"> Green</label></div>
+           </div>
+           <div class="collection__left__categories">
+              <h1>Arrivals</h1>
+              <div> <input type="checkbox" id="new" value="new"><label for="new">New</label></div>
+              <div> <input type="checkbox" id="old" value="old"><label for="old">Old</label></div>
+           </div>     
+        </div >
+        <div class="collection__verticalbar"> </div>
+        <div class="collection__right">
+          <div class="collection__right__input">
+            <input type="text" id="searchBox" placeholder="search">
+            <i class="fa-solid fa-xmark clear" style=" cursor:pointer;"></i>
+            <i class="fa-solid fa-magnifying-glass search" style="color:#001018;"></i>
+          </div>
+          <div class="no-results" style=" text-align:center;">
+           <i class="fa-solid fa-triangle-exclamation triangle" style="color:#ff4d4d;"></i>
+           <p>No results found</p>
+          </div>
+          <div class="collection__right__items">
+             <div class="cards blue summer new" >
+               <img src="./images/floral-summer-shirt.jpg" alt="floral-summer-shirt">
+               <h2 class="nowrap ">Floral Summer Shirt</h2>
+               <p>₹220</p>
+             </div>
+             <div class="cards green beach new">
+               <img src="./images/summer-green.jpg" alt="summer-green">
+               <h2 class="nowrap">Summer Green</h2>
+               <p>₹260</p>
+             </div>
+             <div class="cards red party old">
+               <img src="./images/party-floral-shirt.jpg" alt="party-floral-shirt">
+               <h2 class="nowrap">Party Floral Shirt</h2>
+               <p>₹399</p>
+             </div>
+             <div class="cards white beach old">
+               <img src="./images/floral-summer-shirt-pink.jpg" alt="floral-summer-shirt-pink">
+               <h2 class="nowrap">Floral Summer Shirt</h2>
+               <p>₹399</p>
+             </div>
+             <div class="cards white beach old">
+               <img src="./images/beach-shirt.jpg" alt="beach-shirt">
+               <h2 class="nowrap">Beach Shirt</h2>
+               <p>₹579</p>
+             </div>
+             <div class="cards red party old">
+               <img src="./images/shirt-party-red.jpg" alt="shirt-party-red">
+               <h2 class="nowrap">Shirt Party Red</h2>
+               <p>₹579</p>
+             </div>
+             <div class="cards red party old">
+               <img src="./images/party-floral-shirt.jpg" alt="party-floral-shirt">
+               <h2 class="nowrap">Party Floral Shirt</h2>
+               <p>₹399</p>
+             </div>
+             <div class="cards red party old">
+               <img src="./images/shirt-party-red.jpg" alt="shirt-party-red">
+               <h2 class="nowrap">Shirt Party Red</h2>
+               <p>₹579</p>
+             </div>
+              <div class="cards blue summer new">
+               <img src="./images/floral-summer-shirt.jpg" alt="floral-summer-shirt">
+               <h2 class="nowrap">Floral Summer Shirt</h2>
+               <p>₹220</p>
+             </div>
+          </div>
+        </div>
+    </section>
+    <!--News section-->
+      <section class="news">
+        <h2>Join our News Letter</h2>
+        <p>
+          Signup for our email newspaper to get exclusive discounts, updates,
+          and more
+        </p>
+        <input type="email" style="width: 80%" />
+        <button class="nowrap">
+          Subscribe
+          <i class="fa-solid fa-arrow-right" style="color: white"> </i>
+        </button>
+      </section>
+    </main>
+    <footer>
+      <section class="footer">
+        <h2>Nostra</h2>
+        <p>
+          The Standard chunk of Lorem ipsum used since the 1500s is reprodused
+          below for those interest
+        </p>
+        <div class="icons">
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-facebook"></i>
+        </div>
+        <p>@ 2023 Nostra.com</p>
+      </section>
+    <!--Javascript file-->
+    <script src="./products.js"></script>
+</body>
+</html>
